@@ -1,0 +1,3 @@
+[submodule "cifar10"]
+	path = cifar10
+	url = git@github.com:yh2mai/cifar10.git
